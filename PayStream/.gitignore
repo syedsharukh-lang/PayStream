@@ -1,0 +1,11 @@
+bin/
+obj/
+out/
+.vscode/
+.idea/
+*.user
+*.suo
+.env
+.DS_Store
+Thumbs.db
+outbox.jsonl
